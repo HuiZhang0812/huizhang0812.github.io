@@ -18,13 +18,13 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # Biography
-I'm a final-year Ph.D. student in the School of Computer Science at Fudan University, supervised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/) and [Prof. Yu-Gang Jiang](https://scholar.google.com/citations?user=f3_FP8AAAAAJ&hl=en). 
+I'm a final-year Ph.D. student in the School of Computer Science at Fudan University, supervised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/) and [Prof. Yu-Gang Jiang](https://scholar.google.com/citations?user=f3_FP8AAAAAJ&hl=en). I am currently a research intern at **WeChat AI, Tencent**.
 
 
 My research interest lies in computer vision and deep learning. My current research focuses on **Unified Model for Generation and Understanding**, Image Generation and Editing, and Video Generation. My previous research focuses on anomaly detection.
 
 
-I am set to graduate in 2026 and am actively **seeking internship and job opportunities**. If you are interested in discussing potential collaborations or positions, please feel free to email me at hui_zhang23@m.fudan.edu.cn.
+If you are interested in discussing potential collaborations or positions, please feel free to email me at hui_zhang23@m.fudan.edu.cn.
 
 
 
@@ -138,6 +138,10 @@ Danfeng Li, **Hui Zhang**, Sheng Wang, Jiacheng Li, Zuxuan Wu
 - **2024.01 - 2025.07**, Research Intern.
   - [**ByteDance**](https://www.bytedance.com/en/), Intelligent Creation, Shanghai
   - Research: Efficient and Controllable Image Generation
+
+- **2025.08 - Present**, Research Intern.
+  - [**Tencent**](https://www.tencent.com/en-us/), WeChat AI, Shanghai
+  - Research: Image Generation and Editing, Vision-Language Models
 
 # 💼 Academic Service
 - Reviewer: CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR
