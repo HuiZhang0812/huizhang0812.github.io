@@ -21,7 +21,7 @@ redirect_from:
 I'm a final-year Ph.D. student in the School of Computer Science at Fudan University, supervised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/) and [Prof. Yu-Gang Jiang](https://scholar.google.com/citations?user=f3_FP8AAAAAJ&hl=en). 
 
 
-My research interest lies in computer vision and deep learning. My current research focuses on **Unified Model for Generation and Understanding**, Image Generation, and Video Generation. My previous research focuses on anomaly detection.
+My research interest lies in computer vision and deep learning. My current research focuses on **Unified Model for Generation and Understanding**, Image Generation and Editing, and Video Generation. My previous research focuses on anomaly detection.
 
 
 I am set to graduate in 2026 and am actively **seeking internship and job opportunities**. If you are interested in discussing potential collaborations or positions, please feel free to email me at hui_zhang23@m.fudan.edu.cn.
@@ -29,6 +29,18 @@ I am set to graduate in 2026 and am actively **seeking internship and job opport
 
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/teaser_all_logo.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[WeEdit: A Dataset, Benchmark and Glyph-Guided Framework for Text-centric Image Editing](https://arxiv.org/abs/2603.11593)
+
+**Hui Zhang**, Juntao Liu, Zongkai Liu, Liqiang Niu, Fandong Meng, Zuxuan Wu, Yu-Gang Jiang
+
+[**[Code]**](https://github.com/HuiZhang0812/WeEdit) [**[Project Page]**](https://huizhang0812.github.io/WeEdit/) [**[Benchmark]**](https://huggingface.co/datasets/HuiZhang0812/WeEdit_benchmark)
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/CreatiDesign.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
