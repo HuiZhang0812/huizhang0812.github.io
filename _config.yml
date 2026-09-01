@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Hui Zhang"
   avatar           : "images/avatar.png"
-  bio              : "Ph.D. Candidate at Fudan University"
+  bio              : "Weixin AI, Tencent"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=PM0wt9wAAAAJ"
-  email            : "hui_zhang23@m.fudan.edu.cn"
+  email            : "zhanghui98.gm@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :

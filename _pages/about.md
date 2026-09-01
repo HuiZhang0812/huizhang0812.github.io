@@ -18,19 +18,19 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # Biography
-I'm a final-year Ph.D. student in the School of Computer Science at Fudan University, supervised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/) and [Prof. Yu-Gang Jiang](https://scholar.google.com/citations?user=f3_FP8AAAAAJ&hl=en). I am currently a research intern at **WeChat AI, Tencent**.
+I'm a Research Scientist at **Weixin AI, Tencent**. Before this, I obtained my Ph.D. degree from the School of Computer Science at Fudan University, supervised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/) and [Prof. Yu-Gang Jiang](https://scholar.google.com/citations?user=f3_FP8AAAAAJ&hl=en).
 
 
-My research interest lies in computer vision and deep learning. My current research focuses on **Unified Model for Generation and Understanding**, Image Generation and Editing, and Video Generation. My previous research focuses on anomaly detection.
+My research interest lies in **multimodal understanding and generation**. Currently, I work on Agentic RL, Generative Models, and Multimodal Understanding.
 
 
-If you are interested in discussing potential collaborations or positions, please feel free to email me at hui_zhang23@m.fudan.edu.cn.
+If you are interested in discussing potential collaborations, please feel free to email me at zhanghui98.gm@gmail.com.
 
 
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/teaser_all_logo.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 (Oral)</div><img src='images/teaser_all_logo.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [WeEdit: A Dataset, Benchmark and Glyph-Guided Framework for Text-centric Image Editing](https://arxiv.org/abs/2603.11593)
@@ -122,6 +122,8 @@ Danfeng Li, **Hui Zhang**, Sheng Wang, Jiacheng Li, Zuxuan Wu
 
 
 # 🎖 Honors and Awards
+- 2026.05, **Shanghai Outstanding Graduate**, Shanghai Municipal Education Commission
+- 2025.12, **National Scholarship** of China (**Top 1%**, PhD)
 - 2023.12, **First Class Award Scholarship**, Fudan University (**Top 10%**, PhD)
 - 2022.12, **Excellent Academic Scholarship**, Fudan University (**Top 5%**, Master)
 - 2021.03, **Perfect Score (150/150) in Mathematics**, Nationwide Master's Program Unified Admissions Examination (**Top 0.1%**, Nationally)
@@ -130,18 +132,23 @@ Danfeng Li, **Hui Zhang**, Sheng Wang, Jiacheng Li, Zuxuan Wu
 - 2019.05, **Second Prizes**, 10th "Blue Bridge Cup" National C/C++ Programming Contest (**Top 2%**)
 <!-- 2020.06, **Outstanding graduates** of Jiangsu University of Science and Technology (**Top 5%**)-->
 
-# 🔍 Research Experience
-- **2022.03 - 2023.03**, Research Intern.
-  - [**Huawei**](https://www.huawei.com/en/), Central Media Technology Institute, Hangzhou
-  - Research: Anomaly Detection
+# 🔍 Experience
+
+- **2025.07 - Present**, Research Scientist.
+  - [**Tencent**](https://www.tencent.com/en-us/), Weixin AI
+  - Research: Agentic RL, Generative Models, Multimodal Understanding
+
+- **2025.08 - 2026.06**, Research Intern.
+  - [**Tencent**](https://www.tencent.com/en-us/), Weixin AI
+  - Research: Image Generation and Editing
 
 - **2024.01 - 2025.07**, Research Intern.
-  - [**ByteDance**](https://www.bytedance.com/en/), Intelligent Creation, Shanghai
+  - [**ByteDance**](https://www.bytedance.com/en/), Intelligent Creation
   - Research: Efficient and Controllable Image Generation
 
-- **2025.08 - Present**, Research Intern.
-  - [**Tencent**](https://www.tencent.com/en-us/), WeChat AI, Shanghai
-  - Research: Image Generation and Editing, Vision-Language Models
+- **2022.03 - 2023.03**, Research Intern.
+  - [**Huawei**](https://www.huawei.com/en/), Central Media Technology Institute
+  - Research: Anomaly Detection
 
 # 💼 Academic Service
 - Reviewer: CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR
