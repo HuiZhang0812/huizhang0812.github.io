@@ -30,6 +30,30 @@ If you are interested in discussing potential collaborations, please feel free t
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/WeAgent-MMGenEdit.webp' alt="WeAgent-MMGenEdit results" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[WeAgent-MMGenEdit: A Full-Stack Recipe for Multimodal Agentic Image Generation and Editing](https://arxiv.org/pdf/2609.05171)
+
+**Hui Zhang**, Zongkai Liu, Liqiang Niu, Juntao Liu, Han Li, Zhen Cao, Wenchao Chen, Chengduo Zhao, Fandong Meng
+
+[**[Project Page]**](https://huizhang0812.github.io/WeAgent-MMGenEdit/)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/WeAgent-MMSearch.png' alt="WeAgent-MMSearch results" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[WeAgent-MMSearch: Native Text–Vision Interaction for Multimodal Search Agents](https://arxiv.org/pdf/2608.28062)
+
+Zongkai Liu, **Hui Zhang**, Liqiang Niu, Zhen Cao, Han Li, Juntao Liu, Wenchao Chen, Chengduo Zhao, Chao Yu, Fandong Meng
+
+[**[Project Page]**](https://kkkaiaiai.github.io/WeAgent-MMSearch/)
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026 (Oral)</div><img src='images/teaser_all_logo.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
