@@ -8,6 +8,8 @@
 # Site Settings
 title                    : "Hui Zhang(张辉)"
 description              : 
+url                      : "https://huizhang0812.github.io"
+baseurl                  : ""
 repository               : "HuiZhang0812/huizhang0812.github.io"
 google_scholar_stats_use_cdn : true
 

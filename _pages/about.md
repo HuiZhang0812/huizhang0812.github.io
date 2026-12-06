@@ -18,10 +18,10 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # Biography
-I'm a Research Scientist at **Weixin AI, Tencent**. Before this, I obtained my Ph.D. degree from the School of Computer Science at Fudan University, supervised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/) and [Prof. Yu-Gang Jiang](https://scholar.google.com/citations?user=f3_FP8AAAAAJ&hl=en).
+I’m a Research Scientist in the **WeLM Team** at **Weixin AI, Tencent**. Before this, I obtained my Ph.D. degree from the School of Computer Science at Fudan University, supervised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/) and [Prof. Yu-Gang Jiang](https://scholar.google.com/citations?user=f3_FP8AAAAAJ&hl=en).
 
 
-My research interest lies in **multimodal understanding and generation**. Currently, I work on Agentic RL, Generative Models, and Multimodal Understanding.
+My research interest lies in **Multimodal Understanding and Generation**. Currently, I work on Multimodal Agents, Generative Models, and Embodied AI.
 
 
 If you are interested in discussing potential collaborations, please feel free to email me at zhanghui98.gm@gmail.com.
@@ -50,6 +50,18 @@ If you are interested in discussing potential collaborations, please feel free t
 Zongkai Liu, **Hui Zhang**, Liqiang Niu, Zhen Cao, Han Li, Juntao Liu, Wenchao Chen, Chengduo Zhao, Chao Yu, Fandong Meng
 
 [**[Project Page]**](https://kkkaiaiai.github.io/WeAgent-MMSearch/)
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CoRL 2026</div><img src='images/ThinkingVLA.png' alt="ThinkingVLA model architecture" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[ThinkingVLA: Interleaved Vision and Language Reasoning for Robotic Manipulation](https://arxiv.org/pdf/2606.17937)
+
+Tianyi Lu, **Hui Zhang**, Zijie Diao, Junke Wang, Shengqi Xu, Xingyao Lin, Guojin Zhong, Ziyi Ye, Peng Wang, Zuxuan Wu, Yu-Gang Jiang
+
+[**[Project Page]**](https://fitz135.github.io/thinkingvla.github.io/)
 </div>
 </div>
 
